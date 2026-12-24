@@ -70,7 +70,7 @@ Com a senha em mãos, rodei `su` para virar `root`. Acabei rodando `cat flag.txt
     root@ip-10-66-133-179:~# cat flag.txt
     THM{YouGotRoot}
 
-**Flag: `THM{YouGotRoot}`
+**Flag:** `THM{YouGotRoot}`
 
 ## O que ficou desse lab
 - Senha anotada em papel facilita o acesso inicial sem precisar explorar nenhuma falha técnica.
